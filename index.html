@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresiasi Musik - SMA Kelas XII</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="logo">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div class="title-section">
+                        <h1>Apresiasi Musik</h1>
+                        <p>SMA Kelas XII - Pembelajaran Interaktif</p>
+                    </div>
+                </div>
+                
+                <div class="teacher-info">
+                    <h2>Subiono Ahmad</h2>
+                    <p>Pengampu Mapel Seni Musik</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- Learning Objective -->
+            <div class="card primary-card">
+                <div class="card-header">
+                    <div class="icon-box primary-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div>
+                        <h2>Tujuan Pembelajaran</h2>
+                        <p>Mendeskripsikan makna apresiasi dan sikap apresiatif dalam musik</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Apersepsi -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box accent-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h2>Apersepsi</h2>
+                </div>
+                
+                <div class="content">
+                    <p><strong>Apa itu Apresiasi Musik?</strong> Apresiasi musik adalah kemampuan untuk memahami, menilai, dan menikmati karya musik dengan baik. Ketika kita mengapresiasi musik, kita tidak hanya mendengarkan melodi dan liriknya, tetapi juga memahami pesan, emosi, dan nilai-nilai yang terkandung dalam karya tersebut.</p>
+                    
+                    <p>Sikap apresiatif dalam musik sangat penting karena membantu kita:</p>
+                    <ul>
+                        <li>Mengembangkan kepekaan terhadap keindahan musik</li>
+                        <li>Memahami pesan dan makna yang disampaikan musisi</li>
+                        <li>Menghargai kreativitas dan kerja keras para seniman</li>
+                        <li>Memperkaya pengalaman emosional dan spiritual</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Video Activity -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box video-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h2>Aktivitas: Menonton dan Mengapresiasi</h2>
+                </div>
+
+                <div class="video-section">
+                    <div class="video-container">
+                        <div class="video-wrapper">
+                            <iframe 
+                                src="https://www.youtube.com/embed/WqO0EYmNM8I" 
+                                title="Erwin Gutawa ft. Ruth Sahanaya – Andaikan Kau Datang"
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <p class="video-caption">Video: Erwin Gutawa ft. Ruth Sahanaya – Andaikan Kau Datang</p>
+                    </div>
+
+                    <div class="questions-panel">
+                        <div class="questions-box">
+                            <h3>Pertanyaan Pemantik</h3>
+                            <div class="question-item">
+                                <i class="fas fa-question-circle"></i>
+                                <span>Apa pesan yang kamu rasakan dari lagu ini?</span>
+                            </div>
+                            <div class="question-item">
+                                <i class="fas fa-question-circle"></i>
+                                <span>Bagaimana penampilan musisi mempengaruhi perasaanmu?</span>
+                            </div>
+                            <div class="question-item">
+                                <i class="fas fa-question-circle"></i>
+                                <span>Unsur musik apa yang paling menonjol dalam karya ini?</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reflection Section -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box secondary-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h2>Refleksi Pribadi</h2>
+                </div>
+
+                <div class="reflection-section">
+                    <div class="reflection-input">
+                        <label for="reflection-textarea">Tuliskan refleksi dan apresiasi Anda tentang video musik yang telah ditonton:</label>
+                        <textarea 
+                            id="reflection-textarea" 
+                            rows="6" 
+                            placeholder="Contoh: Lagu ini memberikan pesan tentang harapan dan cinta. Permainan piano yang lembut menciptakan suasana yang menyentuh hati...">
+                        </textarea>
+                        <button onclick="saveReflection()" class="btn btn-primary">
+                            <i class="fas fa-save"></i>
+                            Simpan Refleksi
+                        </button>
+                    </div>
+
+                    <div class="reflection-display">
+                        <h3>Refleksi Anda:</h3>
+                        <div id="reflection-output" class="reflection-output">
+                            Refleksi Anda akan ditampilkan di sini setelah Anda mengetik dan menyimpannya...
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Discussion Guidelines -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box purple-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h2>Diskusi & Tugas Kelompok</h2>
+                </div>
+
+                <div class="discussion-section">
+                    <div class="discussion-box purple-box">
+                        <h3>Panduan Diskusi Kelompok</h3>
+                        <ol>
+                            <li>Bentuk kelompok 4-5 orang</li>
+                            <li>Diskusikan interpretasi masing-masing tentang video musik</li>
+                            <li>Identifikasi unsur-unsur musik yang menonjol</li>
+                            <li>Bahas pesan moral yang terkandung dalam lagu</li>
+                            <li>Siapkan presentasi kelompok (5 menit)</li>
+                        </ol>
+                    </div>
+
+                    <div class="discussion-box orange-box">
+                        <h3>Tugas Kelompok</h3>
+                        <div class="task-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Analisis lirik dan maknanya</span>
+                        </div>
+                        <div class="task-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Identifikasi genre dan karakteristik musik</span>
+                        </div>
+                        <div class="task-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Evaluasi kualitas aransemen musik</span>
+                        </div>
+                        <div class="task-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Berikan apresiasi konstruktif</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Section -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="icon-box green-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <div>
+                        <h2>Latihan Soal</h2>
+                        <p>Uji pemahaman Anda tentang apresiasi musik</p>
+                    </div>
+                </div>
+
+                <div id="quiz-container" class="quiz-container">
+                    <!-- Quiz questions will be generated by JavaScript -->
+                </div>
+
+                <div class="quiz-actions">
+                    <button onclick="checkAnswers()" class="btn btn-secondary">
+                        <i class="fas fa-check"></i>
+                        Periksa Jawaban
+                    </button>
+                    
+                    <div id="score-display" class="score-display" style="display: none;">
+                        <span id="score-text">Skor Anda: 0/3</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Apresiasi Musik - SMA Kelas XII</h3>
+                    <p>Pembelajaran interaktif untuk mengembangkan pemahaman dan sikap apresiatif terhadap karya musik Indonesia.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak Pengajar</h3>
+                    <p>Subiono Ahmad</p>
+                    <p class="small">Pengampu Mapel Seni Musik</p>
+                    <p class="small">© 2024 - Pembelajaran Seni Musik</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
